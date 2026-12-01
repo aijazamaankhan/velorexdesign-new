@@ -410,7 +410,8 @@ const STATIC_WELLNESS_PRODUCTS = [
             'images/products/vijaysar/vijaysar-wood-glass-how-long-it-lasts.webp',
             'images/products/vijaysar/vijaysar-wood-glass-size-details.webp',
             'images/products/vijaysar/vijaysar-wood-glass-whats-in-the-box.webp',
-            'images/products/vijaysar/vijaysar-wood-glass-care-guide.webp'
+            'images/products/vijaysar/vijaysar-wood-glass-care-guide.webp',
+            'images/products/vijaysar/social-banner-amazon.webp'
         ],
         cat: 'wellness',
         desc: 'A traditional Ayurvedic tumbler hand-turned from the heartwood of the Vijaysar tree (Pterocarpus marsupium, the Indian Kino tree). Fill it with drinking water at night and let it sit for 8–10 hours; by morning the water turns light brown as the wood’s natural bioactive compounds infuse into it. Drink on an empty stomach to support healthy metabolism and blood sugar balance. 100% natural wood — no paints, chemicals or polishes. Replace after 30 to 90 days, depending on how often you use it. (Traditional wellness product, not a medicine.)',
@@ -428,7 +429,8 @@ const STATIC_WELLNESS_PRODUCTS = [
         images: [
             'images/products/comb-basic/neem-wood-comb-main.webp',
             'images/products/comb-basic/neem-wood-comb-photo-1.webp',
-            'images/products/comb-basic/neem-wood-comb-photo-2.webp'
+            'images/products/comb-basic/neem-wood-comb-photo-2.webp',
+            'images/products/comb-basic/social-hero.webp'
         ],
         cat: 'wellness',
         desc: 'Hand-finished comb made from anti-bacterial neem wood. Helps reduce dandruff, soothes an itchy scalp, controls frizz and distributes natural oils through the hair — a chemical-free, static-free alternative to plastic combs.',
@@ -460,7 +462,7 @@ const STATIC_WELLNESS_PRODUCTS = [
         price: 499,
         img: 'images/products/combo/combo-kit.webp',
         banner: 'images/products/combo/banner-wellness-combo-kit.webp',
-        images: ['images/products/combo/combo-kit.webp', 'images/products/combo/glass.webp', 'images/products/combo/comb.webp', 'images/products/combo/stick.webp', 'images/products/combo/leaflet-more-from-velorex.webp'],
+        images: ['images/products/combo/combo-kit.webp', 'images/products/combo/glass.webp', 'images/products/combo/comb.webp', 'images/products/combo/stick.webp', 'images/products/combo/leaflet-more-from-velorex.webp', 'images/products/combo/promo-banner.webp'],
         cat: 'wellness',
         desc: 'A 3-piece set of traditional wood wellness tools: a Vijaysar wooden glass (Pterocarpus marsupium) for overnight infused water, a neem wood comb that detangles gently and reduces static, and a ridged wooden acupressure stick for pressure points on the scalp and body. Made in India by Velorex Design.',
         stock: 50,
@@ -481,7 +483,9 @@ const STATIC_WELLNESS_PRODUCTS = [
             'images/products/comb-floral/floral-neem-comb-features-size.webp',
             'images/products/comb-floral/floral-neem-comb-in-the-box.webp',
             'images/products/comb-floral/box-3d-open.webp',
-            'images/products/comb-floral/box-3d.webp'
+            'images/products/comb-floral/box-3d.webp',
+            'images/products/comb-floral/social-hero.webp',
+            'images/products/comb-floral/social-design-detail.webp'
         ],
         cat: 'wellness',
         desc: 'From the Velorex Premium Collection. A neem wood comb with a delicate flower sprig engraved on it, finished by hand. Wide, smooth teeth glide through hair, and the wood does not build up static the way plastic does, so there is less frizz. Gentle on hair and scalp, plastic-free, and packed in a premium gift box. Size: approx. 16.5 × 5.1 cm. Colour, grain and finish vary with natural wood and hand finishing, so each piece is one of a kind.',
@@ -503,7 +507,9 @@ const STATIC_WELLNESS_PRODUCTS = [
             'images/products/comb-handle/handle-neem-comb-features-size.webp',
             'images/products/comb-handle/handle-neem-comb-in-the-box.webp',
             'images/products/comb-handle/box-3d-open.webp',
-            'images/products/comb-handle/box-3d.webp'
+            'images/products/comb-handle/box-3d.webp',
+            'images/products/comb-handle/social-hero.webp',
+            'images/products/comb-handle/social-design-detail.webp'
         ],
         cat: 'wellness',
         desc: 'From the Velorex Premium Collection. A long, rounded handle that sits comfortably in your hand, with smooth, evenly spaced teeth for slow, gentle combing. Natural neem wood, anti-static so there is less frizz, gentle on the scalp and plastic-free. Comes in a premium gift box. Size: approx. 18.2 × 5.1 cm. Colour, grain and finish vary with natural wood and hand finishing.',
@@ -527,7 +533,9 @@ const STATIC_WELLNESS_PRODUCTS = [
             'images/products/comb-combo/neem-comb-combo-premium-box.webp',
             'images/products/comb-combo/neem-comb-combo-in-the-box.webp',
             'images/products/comb-combo/box-3d-open.webp',
-            'images/products/comb-combo/box-3d.webp'
+            'images/products/comb-combo/box-3d.webp',
+            'images/products/comb-combo/social-hero.webp',
+            'images/products/comb-combo/social-design-detail.webp'
         ],
         cat: 'wellness',
         desc: 'A set of two natural neem wood combs. The Handle Comb (approx. 18.2 × 5.1 cm) has a long, rounded handle for everyday combing at home; the compact Regular Comb (approx. 16 × 5.7 cm) fits in a bag, desk drawer or travel kit. Both are shaped and finished by hand in India, with smooth rounded teeth that glide through hair without pulling. How to use: comb slowly from scalp to ends on dry or slightly damp hair, wipe with a dry cloth after use, do not soak in water, and rub in a drop of hair oil now and then to nourish the wood. In the box: 1 Handle Comb, 1 Regular Comb, premium gift box, care leaflet.',
@@ -560,7 +568,9 @@ const STATIC_CATALOG_PRODUCTS = [
         images: [
             'images/products/mango-tray/mango-sheesham-tray-main.webp',
             'images/products/mango-tray/mango-sheesham-tray-hero.webp',
-            'images/products/mango-tray/mango-sheesham-tray-in-the-box.webp'
+            'images/products/mango-tray/mango-sheesham-tray-in-the-box.webp',
+            'images/products/mango-tray/social-hero.webp',
+            'images/products/mango-tray/social-banner.webp'
         ],
         cat: 'wood',
         desc: 'A hand-carved serving tray in solid Sheesham (Indian rosewood), shaped like a mango / paisley motif. Concentric hand-cut grooves ripple out from a deep scooped well, and the whole edge is finished with a scalloped, hand-chiselled border. Three turned legs screw in and out, so the same piece works as a footed serving stand, a flat platter or a wall display piece. Natural wood grain and tone vary from piece to piece — no two trays are identical.',
@@ -585,7 +595,8 @@ const STATIC_CATALOG_PRODUCTS = [
             'images/products/tray/brass-inlay-tray-hand-carving.webp',
             'images/products/tray/brass-inlay-tray-perfect-for.webp',
             'images/products/tray/brass-inlay-tray-care-details.webp',
-            'images/products/tray/gift-box-open.webp'
+            'images/products/tray/gift-box-open.webp',
+            'images/products/tray/social-banner-wide.webp'
         ],
         cat: 'wood',
         desc: 'A solid wood serving tray from the Velorex Heritage Collection. The border of flowers and vines is cut by hand, and the centre carries a brass inlay of petals and leaves set by hand into the grain. Cut-out handles on both ends give an easy, steady grip. Size: 12 × 8 inches (30.5 × 20.3 cm), 4.5 cm high. Use it for tea and snacks, as a dressing-table or puja tray, or as a gift. Ships in a printed gift box with a thank-you card and care leaflet. Wipe with a dry cloth; do not soak. Natural wood grain and tone vary from piece to piece.',
