@@ -2365,13 +2365,26 @@ const app = {
     },
 
     renderProductDetail(id) {
-        const product = PRODUCTS.find(p => String(p.id) === String(id));
+        let product = PRODUCTS.find(p => String(p.id) === String(id));
+        // Legacy starter IDs (w-vijaysar, w-neem-comb, etc.) were replaced by
+        // numeric DB IDs after ensureCatalogSeed ran. Match by the old starter
+        // product's name so bookmarked/shared links still work.
+        if (!product && PRODUCTS.length && /^[a-z]/.test(id)) {
+            const legacy = STATIC_WELLNESS_PRODUCTS.find(s => s.id === id)
+                        || STATIC_CATALOG_PRODUCTS.find(s => s.id === id);
+            if (legacy) {
+                product = PRODUCTS.find(p => String(p.name).trim().toLowerCase() === String(legacy.name).trim().toLowerCase());
+                if (product) {
+                    const canon = routeToPath('product-detail', { id: product.id });
+                    history.replaceState(null, '', canon);
+                }
+            }
+        }
         const container = document.getElementById('productDetailContent');
         if (!container) return;
 
         if (!product) {
             container.innerHTML = `<h2>Product not found.</h2>`;
-            // Products are still loading on a first visit, so only call it missing once they are in.
             if (PRODUCTS.length) setSeo({ title: 'Product not found | Velorex Design', noindex: true });
             return;
         }
