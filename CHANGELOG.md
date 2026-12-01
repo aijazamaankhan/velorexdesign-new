@@ -7,6 +7,13 @@ This file records repository development. Entries under **Unreleased** describe 
 - Indian languages, Phase 1: globe language switcher in the header; Hindi, Bengali and Tamil (all `draft`, written natively, not machine-translated). Product names show the local name with the English name underneath. New `js/i18n.js`, `lang/*.json`, `docs/I18N.md`; text hooks in `index.html` (`data-i18n`) and `js/index.js` (`tr()`, `lp()`). See docs/I18N.md for what is done and what is next.
 - Footer redesign (in progress): "Our Other Stores" pulled out of Support & Legal into its own horizontal card row (`footer-family`), Amazon button moved to the brand column, cleaner grid.
 
+## mobile-polish, 2 December 2026 (deployed)
+
+- **Social media images added** to all 12 product galleries (from `Z:\Velorex` social assets, converted to webp).
+- **Product detail page redesign (2026 polish):** card layout with prev/next gallery, horizontal image carousel in "Product Details" section, breadcrumbs, trust badges, share buttons, "About this piece" accordion.
+- **Legacy product URL fix:** old starter-product URLs (`/product/w-vijaysar`, `/product/w-neem-comb`, `/product/wd-carved-tray`, etc.) now resolve to the correct database product and redirect to the canonical URL.
+- **Security logging system:** attack detection (SQL injection, XSS, directory traversal, scanner probes, overflow), brute-force monitoring, login event logging, admin Security Logs panel.
+
 ## product-images-nov25-v2, 25 November 2026 (deployed)
 
 - **Product images refreshed from `Z:\Velorex`:**
