@@ -1,5 +1,6 @@
 <?php
 require_once 'db.php';
+require_once 'security-lib.php';
 session_start();
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
@@ -10,6 +11,9 @@ $identifier = strField($_POST, 'email', 150);
 $password = isset($_POST['password']) && is_string($_POST['password']) ? $_POST['password'] : '';
 
 // At most 8 failed admin logins per 15 minutes from one IP address.
+if (count(rateLimitHits('admin-login', 900)) >= 8) {
+    sec_log_brute_force($conn, $identifier);
+}
 rateLimitCheck('admin-login', 8, 900);
 
 if ($identifier === '' || $password === '') {
@@ -27,10 +31,12 @@ $admin = $result->num_rows === 1 ? $result->fetch_assoc() : null;
 $hash = $admin ? $admin['password_hash'] : '$2y$10$usesomesillystringfore7hnbRJHxXVLeakoG8K30oukPsA.ztMG';
 if (!password_verify($password, $hash) || !$admin) {
     rateLimitHit('admin-login', 900);
+    sec_log_login_failed($conn, $identifier);
     sendResponse(['error' => 'Invalid username or password'], 401);
 }
 
 rateLimitClear('admin-login');
+sec_log_login_success($conn, $admin['email']);
 // New session id on login, so an id planted before login is useless afterwards.
 session_regenerate_id(true);
 

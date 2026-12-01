@@ -206,4 +206,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'OPTIONS') {
     http_response_code(200);
     exit();
 }
+
+// Auto-detect common attack patterns on every request.
+if ($conn && file_exists(__DIR__ . '/security-lib.php')) {
+    require_once __DIR__ . '/security-lib.php';
+    sec_check_request($conn);
+}
 ?>
