@@ -1,5 +1,6 @@
 <?php
 require_once 'db.php';
+require_once 'security-lib.php';
 session_start();
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
@@ -30,6 +31,7 @@ $hash = ($customer && !empty($customer['password_hash']))
     : '$2y$10$usesomesillystringfore7hnbRJHxXVLeakoG8K30oukPsA.ztMG';
 if (!password_verify($password, $hash) || !$customer || empty($customer['password_hash'])) {
     rateLimitHit('customer-login', 900);
+    sec_log_login_failed($conn, $email);
     sendResponse(['error' => 'Invalid email or password'], 401);
 }
 

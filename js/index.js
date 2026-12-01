@@ -401,8 +401,18 @@ const STATIC_WELLNESS_PRODUCTS = [
         name: 'Vijaysar Wood Wellness Glass',
         tagline: 'Fill it at night, drink it at dawn — the Ayurvedic wooden tumbler that infuses your water while you sleep.',
         price: 399,
-        img: 'vijaysar-glass.png',
-        images: ['vijaysar-glass.png', 'images/products/vijaysar/box-front.webp', 'images/products/vijaysar/box-open.webp', 'images/products/vijaysar/box-side.webp', 'images/products/vijaysar/box-back.webp', 'images/products/vijaysar/infographic.webp', 'images/products/vijaysar/leaflet-how-to-use.webp', 'vijaysar-glass-2.png'],
+        img: 'images/products/vijaysar/vijaysar-wood-glass-main-white.webp',
+        banner: 'images/products/vijaysar/banner-vijaysar-wood-glass.webp',
+        images: [
+            'images/products/vijaysar/vijaysar-wood-glass-main-white.webp',
+            'images/products/vijaysar/vijaysar-wood-glass-features.webp',
+            'images/products/vijaysar/vijaysar-wood-glass-how-to-use.webp',
+            'images/products/vijaysar/vijaysar-wood-glass-how-long-it-lasts.webp',
+            'images/products/vijaysar/vijaysar-wood-glass-size-details.webp',
+            'images/products/vijaysar/vijaysar-wood-glass-whats-in-the-box.webp',
+            'images/products/vijaysar/vijaysar-wood-glass-care-guide.webp',
+            'images/products/vijaysar/social-banner-amazon.webp'
+        ],
         cat: 'wellness',
         desc: 'A traditional Ayurvedic tumbler hand-turned from the heartwood of the Vijaysar tree (Pterocarpus marsupium, the Indian Kino tree). Fill it with drinking water at night and let it sit for 8–10 hours; by morning the water turns light brown as the wood’s natural bioactive compounds infuse into it. Drink on an empty stomach to support healthy metabolism and blood sugar balance. 100% natural wood — no paints, chemicals or polishes. Replace after 30 to 90 days, depending on how often you use it. (Traditional wellness product, not a medicine.)',
         stock: 50,
@@ -414,8 +424,14 @@ const STATIC_WELLNESS_PRODUCTS = [
         name: 'Neem Wood Comb',
         tagline: 'Anti-bacterial neem wood that calms the scalp and tames frizz — no plastic, no static.',
         price: 169,
-        img: 'neem-comb.png',
-        images: ['neem-comb.png', 'neem-comb-detailes.png'],
+        img: 'images/products/comb-basic/neem-wood-comb-main.webp',
+        banner: 'images/products/comb-basic/banner-neem-wood-comb.webp',
+        images: [
+            'images/products/comb-basic/neem-wood-comb-main.webp',
+            'images/products/comb-basic/neem-wood-comb-photo-1.webp',
+            'images/products/comb-basic/neem-wood-comb-photo-2.webp',
+            'images/products/comb-basic/social-hero.webp'
+        ],
         cat: 'wellness',
         desc: 'Hand-finished comb made from anti-bacterial neem wood. Helps reduce dandruff, soothes an itchy scalp, controls frizz and distributes natural oils through the hair — a chemical-free, static-free alternative to plastic combs.',
         stock: 100,
@@ -427,8 +443,12 @@ const STATIC_WELLNESS_PRODUCTS = [
         name: 'Acupressure Wooden Stick',
         tagline: 'A pocket-sized wooden tool for pressure points — ease knots and tension wherever you are.',
         price: 149,
-        img: 'acupressure-stick.png',
-        images: ['acupressure-stick.png'],
+        img: 'images/products/acupressure/acupressure-stick-photo-1.webp',
+        banner: 'images/products/acupressure/banner-acupressure-wooden-stick.webp',
+        images: [
+            'images/products/acupressure/acupressure-stick-photo-1.webp',
+            'images/products/acupressure/acupressure-stick-photo-2.webp'
+        ],
         cat: 'wellness',
         desc: 'Hand-held wooden acupressure tool used to stimulate pressure points across the hands, feet and body. Helps ease muscle tension, improve circulation and support everyday relaxation. Crafted from smooth, untreated natural wood.',
         stock: 100,
@@ -441,7 +461,8 @@ const STATIC_WELLNESS_PRODUCTS = [
         tagline: 'The Vijaysar glass, neem comb and acupressure stick together, a complete daily ritual and an easy gift.',
         price: 499,
         img: 'images/products/combo/combo-kit.webp',
-        images: ['images/products/combo/combo-kit.webp', 'images/products/combo/glass.webp', 'images/products/combo/comb.webp', 'images/products/combo/stick.webp', 'images/products/combo/leaflet-more-from-velorex.webp'],
+        banner: 'images/products/combo/banner-wellness-combo-kit.webp',
+        images: ['images/products/combo/combo-kit.webp', 'images/products/combo/glass.webp', 'images/products/combo/comb.webp', 'images/products/combo/stick.webp', 'images/products/combo/leaflet-more-from-velorex.webp', 'images/products/combo/promo-banner.webp'],
         cat: 'wellness',
         desc: 'A 3-piece set of traditional wood wellness tools: a Vijaysar wooden glass (Pterocarpus marsupium) for overnight infused water, a neem wood comb that detangles gently and reduces static, and a ridged wooden acupressure stick for pressure points on the scalp and body. Made in India by Velorex Design.',
         stock: 50,
@@ -453,8 +474,19 @@ const STATIC_WELLNESS_PRODUCTS = [
         name: 'Premium Floral Neem Comb',
         tagline: 'Natural neem wood with a hand-finished flower engraving, packed in a premium gift box.',
         price: 299,
-        img: 'images/products/comb-floral/hero.webp',
-        images: ['images/products/comb-floral/hero.webp', 'images/products/comb-floral/cutout.webp', 'images/products/comb-floral/detail.webp', 'images/products/comb-floral/size.webp', 'images/products/comb-floral/box-3d-open.webp', 'images/products/comb-floral/box-3d.webp'],
+        img: 'images/products/comb-floral/floral-neem-comb-main-white.webp',
+        banner: 'images/products/comb-floral/banner-premium-floral-neem-comb.webp',
+        images: [
+            'images/products/comb-floral/floral-neem-comb-main-white.webp',
+            'images/products/comb-floral/floral-neem-comb-design.webp',
+            'images/products/comb-floral/floral-neem-comb-design-detail.webp',
+            'images/products/comb-floral/floral-neem-comb-features-size.webp',
+            'images/products/comb-floral/floral-neem-comb-in-the-box.webp',
+            'images/products/comb-floral/box-3d-open.webp',
+            'images/products/comb-floral/box-3d.webp',
+            'images/products/comb-floral/social-hero.webp',
+            'images/products/comb-floral/social-design-detail.webp'
+        ],
         cat: 'wellness',
         desc: 'From the Velorex Premium Collection. A neem wood comb with a delicate flower sprig engraved on it, finished by hand. Wide, smooth teeth glide through hair, and the wood does not build up static the way plastic does, so there is less frizz. Gentle on hair and scalp, plastic-free, and packed in a premium gift box. Size: approx. 16.5 × 5.1 cm. Colour, grain and finish vary with natural wood and hand finishing, so each piece is one of a kind.',
         stock: 50,
@@ -466,8 +498,19 @@ const STATIC_WELLNESS_PRODUCTS = [
         name: 'Premium Handle Neem Comb',
         tagline: 'A long, rounded easy-grip handle in natural neem wood, finished by hand.',
         price: 299,
-        img: 'images/products/comb-handle/hero.webp',
-        images: ['images/products/comb-handle/hero.webp', 'images/products/comb-handle/cutout.webp', 'images/products/comb-handle/detail.webp', 'images/products/comb-handle/size.webp', 'images/products/comb-handle/box-3d-open.webp', 'images/products/comb-handle/box-3d.webp'],
+        img: 'images/products/comb-handle/handle-neem-comb-main-white.webp',
+        banner: 'images/products/comb-handle/banner-premium-handle-neem-comb.webp',
+        images: [
+            'images/products/comb-handle/handle-neem-comb-main-white.webp',
+            'images/products/comb-handle/handle-neem-comb-design.webp',
+            'images/products/comb-handle/handle-neem-comb-design-detail.webp',
+            'images/products/comb-handle/handle-neem-comb-features-size.webp',
+            'images/products/comb-handle/handle-neem-comb-in-the-box.webp',
+            'images/products/comb-handle/box-3d-open.webp',
+            'images/products/comb-handle/box-3d.webp',
+            'images/products/comb-handle/social-hero.webp',
+            'images/products/comb-handle/social-design-detail.webp'
+        ],
         cat: 'wellness',
         desc: 'From the Velorex Premium Collection. A long, rounded handle that sits comfortably in your hand, with smooth, evenly spaced teeth for slow, gentle combing. Natural neem wood, anti-static so there is less frizz, gentle on the scalp and plastic-free. Comes in a premium gift box. Size: approx. 18.2 × 5.1 cm. Colour, grain and finish vary with natural wood and hand finishing.',
         stock: 50,
@@ -479,8 +522,21 @@ const STATIC_WELLNESS_PRODUCTS = [
         name: 'Premium Neem Comb Combo (Handle + Regular)',
         tagline: 'Two neem wood combs in one premium gift box: the Handle Comb for home, the Regular Comb for your bag.',
         price: 329,
-        img: 'images/products/comb-combo/main.webp',
-        images: ['images/products/comb-combo/main.webp', 'images/products/comb-combo/gift-box.webp', 'images/products/comb-combo/detail.webp', 'images/products/comb-combo/sizes.webp', 'images/products/comb-combo/box.webp', 'images/products/comb-combo/box-3d-open.webp', 'images/products/comb-combo/box-3d.webp'],
+        img: 'images/products/comb-combo/neem-comb-combo-main-white.webp',
+        banner: 'images/products/comb-combo/banner-neem-comb-combo.webp',
+        images: [
+            'images/products/comb-combo/neem-comb-combo-main-white.webp',
+            'images/products/comb-combo/neem-comb-combo-design.webp',
+            'images/products/comb-combo/neem-comb-combo-gift-box.webp',
+            'images/products/comb-combo/neem-comb-combo-two-combs-detail.webp',
+            'images/products/comb-combo/neem-comb-combo-features-sizes.webp',
+            'images/products/comb-combo/neem-comb-combo-premium-box.webp',
+            'images/products/comb-combo/neem-comb-combo-in-the-box.webp',
+            'images/products/comb-combo/box-3d-open.webp',
+            'images/products/comb-combo/box-3d.webp',
+            'images/products/comb-combo/social-hero.webp',
+            'images/products/comb-combo/social-design-detail.webp'
+        ],
         cat: 'wellness',
         desc: 'A set of two natural neem wood combs. The Handle Comb (approx. 18.2 × 5.1 cm) has a long, rounded handle for everyday combing at home; the compact Regular Comb (approx. 16 × 5.7 cm) fits in a bag, desk drawer or travel kit. Both are shaped and finished by hand in India, with smooth rounded teeth that glide through hair without pulling. How to use: comb slowly from scalp to ends on dry or slightly damp hair, wipe with a dry cloth after use, do not soak in water, and rub in a drop of hair oil now and then to nourish the wood. In the box: 1 Handle Comb, 1 Regular Comb, premium gift box, care leaflet.',
         stock: 50,
@@ -507,12 +563,14 @@ const STATIC_CATALOG_PRODUCTS = [
         name: 'Mango-Shaped Sheesham Wood Tray',
         tagline: 'Hand-carved solid Sheesham in a mango silhouette — three screw-in legs turn a platter into a serving stand.',
         price: PLACEHOLDER_PRICES['wd-mango-tray'],
-        img: 'images/products/mango-tray-1.jpg',
+        img: 'images/products/mango-tray/mango-sheesham-tray-main.webp',
+        banner: 'images/products/mango-tray/banner-mango-tray.webp',
         images: [
-            'images/products/mango-tray-1.jpg',
-            'images/products/mango-tray-2.jpg',
-            'images/products/mango-tray-3.jpg',
-            'images/products/mango-tray-4.jpg'
+            'images/products/mango-tray/mango-sheesham-tray-main.webp',
+            'images/products/mango-tray/mango-sheesham-tray-hero.webp',
+            'images/products/mango-tray/mango-sheesham-tray-in-the-box.webp',
+            'images/products/mango-tray/social-hero.webp',
+            'images/products/mango-tray/social-banner.webp'
         ],
         cat: 'wood',
         desc: 'A hand-carved serving tray in solid Sheesham (Indian rosewood), shaped like a mango / paisley motif. Concentric hand-cut grooves ripple out from a deep scooped well, and the whole edge is finished with a scalloped, hand-chiselled border. Three turned legs screw in and out, so the same piece works as a footed serving stand, a flat platter or a wall display piece. Natural wood grain and tone vary from piece to piece — no two trays are identical.',
@@ -525,22 +583,20 @@ const STATIC_CATALOG_PRODUCTS = [
         name: 'Hand-Carved Wooden Tray with Brass Inlay — 12" × 8"',
         tagline: 'The Heritage Collection: a hand-carved floral border around a brass-inlaid centre, with cut-out handles.',
         price: 899,
-        img: 'images/products/tray/front.webp',
+        img: 'images/products/tray/brass-inlay-tray-main-white.webp',
+        banner: 'images/products/tray/banner-hand-carved-tray-open-gift-box.webp',
         images: [
-            'images/products/tray/front.webp',
-            'images/products/tray/features.webp',
-            'images/products/tray/detail-inlay.webp',
-            'images/products/tray/detail-flower.webp',
-            'images/products/tray/detail-border.webp',
-            'images/products/tray/detail-side.webp',
-            'images/products/tray/detail-corner.webp',
-            'images/products/tray/back.webp',
-            'images/products/tray/front-back.webp',
-            'images/products/tray/size-guide.webp',
-            'images/products/tray/front-dark.webp',
+            'images/products/tray/brass-inlay-tray-main-white.webp',
+            'images/products/tray/brass-inlay-tray-hero.webp',
+            'images/products/tray/brass-inlay-tray-product-views.webp',
+            'images/products/tray/brass-inlay-tray-features.webp',
+            'images/products/tray/brass-inlay-tray-dimensions.webp',
+            'images/products/tray/brass-inlay-tray-closeup.webp',
+            'images/products/tray/brass-inlay-tray-hand-carving.webp',
+            'images/products/tray/brass-inlay-tray-perfect-for.webp',
+            'images/products/tray/brass-inlay-tray-care-details.webp',
             'images/products/tray/gift-box-open.webp',
-            'images/products/tray/gift-box.webp',
-            'images/products/tray/gift-box-closed.webp'
+            'images/products/tray/social-banner-wide.webp'
         ],
         cat: 'wood',
         desc: 'A solid wood serving tray from the Velorex Heritage Collection. The border of flowers and vines is cut by hand, and the centre carries a brass inlay of petals and leaves set by hand into the grain. Cut-out handles on both ends give an easy, steady grip. Size: 12 × 8 inches (30.5 × 20.3 cm), 4.5 cm high. Use it for tea and snacks, as a dressing-table or puja tray, or as a gift. Ships in a printed gift box with a thank-you card and care leaflet. Wipe with a dry cloth; do not soak. Natural wood grain and tone vary from piece to piece.',
@@ -553,12 +609,13 @@ const STATIC_CATALOG_PRODUCTS = [
         name: 'Velorex 4-Tier Wall Mounted Rack — 24" × 24"',
         tagline: 'Four tiers, 24 inches square — up to 32 spice jars off the counter and onto the wall.',
         price: PLACEHOLDER_PRICES['rk-4tier-24'],
-        img: 'images/products/rack-4tier-1.jpg',
+        img: 'images/products/rack/rack-4tier-1.webp',
+        banner: 'images/products/rack/banner-4tier-wall-rack.webp',
         images: [
-            'images/products/rack-4tier-1.jpg',
-            'images/products/rack-4tier-2.jpg',
-            'images/products/rack-4tier-3.jpg',
-            'images/products/rack-4tier-4.jpg'
+            'images/products/rack/rack-4tier-1.webp',
+            'images/products/rack/rack-4tier-2.webp',
+            'images/products/rack/rack-4tier-3.webp',
+            'images/products/rack/rack-4tier-4.webp'
         ],
         cat: 'rack',
         desc: 'A four-tier wall mounted rack in dark walnut-finish engineered wood (MDF), 24 inches wide by 24 inches tall with a 4 inch deep shelf. Holds 24–32 standard spice jars in the kitchen, or works just as well as a display shelf for books, toys, collectibles and plants. Ships flat as six pre-drilled boards and assembles in minutes.',
@@ -571,14 +628,15 @@ const STATIC_CATALOG_PRODUCTS = [
         name: 'Velorex Multipurpose 2-Tier Organizer Rack — 14" × 14"',
         tagline: 'Deep 6-inch tiers with brass fittings — tall bottles, spice jars or a full row of CDs.',
         price: PLACEHOLDER_PRICES['rk-2tier-14'],
-        img: 'images/products/rack-2tier-14-1.jpg',
+        img: 'images/products/rack/rack-2tier-14-1.webp',
+        banner: 'images/products/rack/banner-organizer-rack.webp',
         images: [
-            'images/products/rack-2tier-14-1.jpg',
-            'images/products/rack-2tier-14-2.jpg',
-            'images/products/rack-2tier-14-3.jpg',
-            'images/products/rack-2tier-14-4.jpg',
-            'images/products/rack-2tier-14-5.jpg',
-            'images/products/rack-2tier-14-6.jpg'
+            'images/products/rack/rack-2tier-14-1.webp',
+            'images/products/rack/rack-2tier-14-2.webp',
+            'images/products/rack/rack-2tier-14-3.webp',
+            'images/products/rack/rack-2tier-14-4.webp',
+            'images/products/rack/rack-2tier-14-5.webp',
+            'images/products/rack/rack-2tier-14-6.webp'
         ],
         cat: 'rack',
         desc: 'A two-tier organizer rack in dark walnut-finish engineered wood (MDF), 14 inches wide by 14 inches tall with deep 6 inch trays and brass connector hardware. The extra depth takes tall spice jars, oil and sauce bottles, tea and coffee tins — or a full row of CDs, DVDs and Blu-ray cases. Sits on a counter or desk, or mounts on a wall.',
@@ -591,12 +649,13 @@ const STATIC_CATALOG_PRODUCTS = [
         name: 'Velorex Compact 2-Tier Spice Rack — 14" × 8"',
         tagline: 'The compact one: 14 by 8 inches of everyday spices, on the counter or inside the cabinet.',
         price: PLACEHOLDER_PRICES['rk-2tier-8'],
-        img: 'images/products/rack-2tier-8-1.jpg',
+        img: 'images/products/rack/rack-2tier-8-1.webp',
+        banner: 'images/products/rack/banner-compact-spice-rack.webp',
         images: [
-            'images/products/rack-2tier-8-1.jpg',
-            'images/products/rack-2tier-8-2.jpg',
-            'images/products/rack-2tier-8-3.jpg',
-            'images/products/rack-2tier-8-4.jpg'
+            'images/products/rack/rack-2tier-8-1.webp',
+            'images/products/rack/rack-2tier-8-2.webp',
+            'images/products/rack/rack-2tier-8-3.webp',
+            'images/products/rack/rack-2tier-8-4.webp'
         ],
         cat: 'rack',
         desc: 'The compact two-tier rack in the same dark walnut-finish engineered wood (MDF) — 14 inches wide, 8 inches tall, 4 inches deep. Sized for a countertop, a kitchen shelf or inside a cabinet, it keeps six to twelve everyday spice jars in easy reach without taking over the worktop. Four flat boards, assembled in minutes.',
@@ -2345,29 +2404,37 @@ const app = {
             `;
         }
 
-        const gallery = (product.images && product.images.length ? product.images : [product.img]).filter(Boolean);
+        // Gallery: only clean product photos (images[0..2] max, no text-overlay listing images)
+        const allImgs = (product.images && product.images.length ? product.images : [product.img]).filter(Boolean);
+        // Use at most 3 clean shots for the main slider (listing/social images go in the detail carousel below)
+        const gallery = allImgs.slice(0, Math.min(3, allImgs.length));
         this._detailGallery = gallery;
+        this._detailGalleryIdx = 0;
+
         const thumbsHtml = gallery.length > 1 ? `
             <div class="pd-thumbs">
                 ${gallery.map((src, i) => `
-                    <button type="button" class="pd-thumb${i === 0 ? ' is-active' : ''}" data-action="select-detail-img" data-idx="${i}" id="detail-thumb-${i}" aria-label="Show image ${i + 1}">
-                        <img src="${escapeAttr(safeUrl(src))}" data-broken-opacity="1" alt="${escapeAttr(product.name + ' - view ' + (i + 1))}" loading="lazy" width="76" height="76">
+                    <button type="button" class="pd-thumb${i === 0 ? ' is-active' : ''}" data-action="select-detail-img" data-idx="${i}" id="detail-thumb-${i}" aria-label="View image ${i + 1}">
+                        <img src="${escapeAttr(safeUrl(src))}" alt="${escapeAttr(product.name + ' — view ' + (i + 1))}" loading="lazy" width="76" height="76">
                     </button>
                 `).join('')}
             </div>` : '';
 
         const amazon = amazonUrlFor(product);
-        const L = lp(product); // display copy in the visitor's language
+        const L = lp(product);
         const descText = String(L.desc || '');
-        // '।' (danda) ends a sentence in Hindi and Bengali.
         const firstSentence = (descText.match(/^[^.!?।]+[.!?।]/) || [descText])[0];
         const restText = descText.slice(firstSentence.length).trim();
         const shareUrl = window.location.origin + routeToPath('product-detail', { id: product.id });
+        const hasNav = gallery.length > 1;
         container.innerHTML = `
             <div class="pd-gallery">
                 <div class="pd-main">
                     ${amazon ? `<span class="pd-flag"><i class="fab fa-amazon"></i> ${tr('chip.onAmazon', 'On Amazon')}</span>` : ''}
                     <img id="detailMainImage" src="${escapeAttr(safeUrl(gallery[0] || ''))}" alt="${escapeAttr(product.name + ' by Velorex Design')}" width="800" height="800" fetchpriority="high" data-fallback="https://placehold.co/600x600/1a1a2e/9890b0?text=${encodeURIComponent(product.name || 'Product')}">
+                    ${hasNav ? `
+                    <button class="pd-nav pd-nav-prev" data-action="select-detail-img" data-idx="prev" aria-label="Previous image"><i class="fas fa-chevron-left"></i></button>
+                    <button class="pd-nav pd-nav-next" data-action="select-detail-img" data-idx="next" aria-label="Next image"><i class="fas fa-chevron-right"></i></button>` : ''}
                 </div>
                 ${thumbsHtml}
             </div>
@@ -2391,7 +2458,7 @@ const app = {
                     <li><i class="fab fa-whatsapp"></i><span><strong>${tr('btn.orderWhatsApp', 'Order on WhatsApp')}</strong>${tr('pd.quickReply', 'Quick reply, Mon–Fri')}</span></li>
                 </ul>
 
-                ${restText ? `<details class="pd-more" open><summary>${tr('pd.about', 'About this piece')}</summary><p>${escapeHtml(restText)}</p></details>` : ''}
+                ${restText ? `<details class="pd-more"><summary>${tr('pd.about', 'About this piece')}</summary><p>${escapeHtml(restText)}</p></details>` : ''}
 
                 <div class="pd-share">
                     <span>${tr('pd.share', 'Share')}</span>
@@ -2401,6 +2468,26 @@ const app = {
                 </div>
             </div>
         `;
+
+        const bannerEl = document.getElementById('productBannerContent');
+        if (bannerEl) {
+            bannerEl.innerHTML = product.banner ? `
+                <div class="pd-banner-wrap">
+                    <img class="pd-banner-img" src="${escapeAttr(safeUrl(product.banner))}" alt="${escapeAttr(product.name + ' — banner')}" loading="lazy">
+                </div>` : '';
+        }
+
+        const detailImagesEl = document.getElementById('productDetailImages');
+        if (detailImagesEl) {
+            const detailImgs = (product.images || []).slice(1).filter(Boolean);
+            detailImagesEl.innerHTML = detailImgs.length ? `
+                <div class="pd-story">
+                    <h2 class="pd-story-heading">Product Details</h2>
+                    <div class="pd-story-grid">
+                        ${detailImgs.map((src, i) => `<img class="pd-story-img" src="${escapeAttr(safeUrl(src))}" alt="${escapeAttr(product.name + ' — detail ' + (i + 2))}" loading="lazy">`).join('')}
+                    </div>
+                </div>` : '';
+        }
 
         const extra = document.getElementById('productExtraContent');
         if (extra) extra.innerHTML = this.productDeepDiveHtml(resolveDetailSlug(product));
@@ -2474,9 +2561,22 @@ const app = {
     },
 
     selectDetailImage(i) {
-        if (!Array.isArray(this._detailGallery) || !this._detailGallery[i]) return;
+        if (!Array.isArray(this._detailGallery)) return;
+        const len = this._detailGallery.length;
+        if (!len) return;
+        // support 'prev' / 'next' strings from arrow buttons
+        if (i === 'prev') i = ((this._detailGalleryIdx || 0) - 1 + len) % len;
+        else if (i === 'next') i = ((this._detailGalleryIdx || 0) + 1) % len;
+        else i = Number(i);
+        if (!this._detailGallery[i]) return;
+        this._detailGalleryIdx = i;
         const main = document.getElementById('detailMainImage');
-        if (main) main.src = safeUrl(this._detailGallery[i]);
+        if (main) {
+            main.classList.remove('swap');
+            void main.offsetWidth;
+            main.src = safeUrl(this._detailGallery[i]);
+            main.classList.add('swap');
+        }
         this._detailGallery.forEach((_, idx) => {
             const t = document.getElementById('detail-thumb-' + idx);
             if (t) t.classList.toggle('is-active', idx === i);
@@ -3299,7 +3399,7 @@ const ACTION_HANDLERS = {
     'select-service':      (e, el) => app.selectServiceType(el.dataset.svc),
     'select-package':      (e, el) => app.selectPackage(el.dataset.svc, parseInt(el.dataset.idx, 10)),
     'proceed-service':     (e, el) => app.proceedService(el.dataset.svc, parseInt(el.dataset.idx, 10)),
-    'select-detail-img':   (e, el) => app.selectDetailImage(parseInt(el.dataset.idx, 10)),
+    'select-detail-img':   (e, el) => app.selectDetailImage(el.dataset.idx === 'prev' || el.dataset.idx === 'next' ? el.dataset.idx : parseInt(el.dataset.idx, 10)),
     'show-register':       () => app.showAuthForm('register'),
     'show-login':          () => app.showAuthForm('login'),
     'faq-toggle':          (e, el) => el.classList.toggle('active'),

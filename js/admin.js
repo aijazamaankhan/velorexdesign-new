@@ -642,7 +642,7 @@ function switchTab(tab, el) {
     document.getElementById(tab + '-tab').style.display = 'block';
     document.querySelectorAll('.nav-link').forEach(n => n.classList.remove('active'));
     if (el) el.classList.add('active');
-    const titles = { inventory: 'Inventory Management', orders: 'Orders Tracking', customers: 'Customer Management', featured: 'Featured Creations', categories: 'Category Management', analytics: 'Dashboard & Profit', settings: 'Store Settings', coupons: 'Coupons and Offers', chat: 'Chat & Messages', loyalty: 'Loyalty Points' };
+    const titles = { inventory: 'Inventory Management', orders: 'Orders Tracking', customers: 'Customer Management', featured: 'Featured Creations', categories: 'Category Management', analytics: 'Dashboard & Profit', settings: 'Store Settings', coupons: 'Coupons and Offers', chat: 'Chat & Messages', loyalty: 'Loyalty Points', security: 'Security Logs' };
     document.getElementById('tabTitle').textContent = titles[tab] || tab;
     if (tab === 'orders') { currentOrderFilter = 'all'; document.querySelectorAll('.order-chip').forEach((c,i) => c.classList.toggle('active', i===0)); renderOrders(); }
     if (tab === 'customers') loadCustomers();
@@ -655,6 +655,7 @@ function switchTab(tab, el) {
     if (tab === 'analytics' && typeof loadAnalytics === 'function') loadAnalytics();
     if (tab === 'chat' && typeof loadMessages === 'function') loadMessages();
     if (tab === 'loyalty' && typeof loadLoyalty === 'function') loadLoyalty();
+    if (tab === 'security' && typeof loadSecurityLogs === 'function') loadSecurityLogs();
 }
 
 function showModal(edit = false) {
